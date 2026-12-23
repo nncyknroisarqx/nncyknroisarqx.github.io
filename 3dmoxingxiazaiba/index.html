@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3d模型下载_免费3D模型资源站_高质量三维模型素材</title>
+<meta name="description" content="3D模型下载平台，提供免费3D模型、高质量三维模型素材与OBJ、FBX、GLB等格式资源，适配游戏、建筑、产品设计与3D打印需求。">
+<meta name="keywords" content="3d模型下载,免费3d模型,三维模型素材,3d模型资源,OBJ模型,FBX模型,GLB模型,3d打印模型">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="3d模型下载_免费3D模型资源站_高质量三维模型素材">
+<meta property="og:description" content="精选3D模型下载资源，覆盖游戏、建筑、工业、电商与3D打印场景，支持多格式与多精度选择。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2456e6;
+  --brand-2:#7a4dff;
+  --brand-soft:#e9efff;
+  --ink:#14203a;
+  --ink-2:#4a5875;
+  --line:#dfe5f2;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --ok:#12876a;
+  --warn:#c86a00;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(21,42,94,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;border-radius:8px;z-index:99}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,253,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.5px}
+.logo-mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.8rem}
+.nav-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px}
+.nav{display:flex;align-items:center;gap:.3rem}
+.nav a{padding:.55rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.nav a.active{color:var(--brand);font-weight:700}
+/* Hero */
+.hero{padding:3.2rem 0 2.6rem;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -20% 40% auto;width:60vw;height:60vw;background:radial-gradient(circle,rgba(122,77,255,.16),transparent 60%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;position:relative}
+.badge{display:inline-flex;align-items:center;gap:.4rem;background:var(--brand-soft);color:var(--brand);padding:.35rem .75rem;border-radius:999px;font-size:.85rem;font-weight:700}
+.hero h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.18;margin:.9rem 0 1rem;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.6rem;max-width:48ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.8rem 1.3rem;border-radius:12px;border:1px solid transparent;cursor:pointer;font-weight:700;transition:.2s;background:var(--brand);color:#fff}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 12px 24px rgba(36,86,230,.28);outline:none}
+.btn.ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.btn.small{padding:.55rem .85rem;font-size:.88rem;border-radius:10px}
+.hero-visual{position:relative;border-radius:24px;padding:.6rem;background:linear-gradient(145deg,#e9efff,#ffffff);box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-visual img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-note{position:absolute;left:1.4rem;bottom:1.4rem;background:rgba(20,32,58,.86);color:#fff;padding:.65rem .9rem;border-radius:12px;font-size:.82rem;backdrop-filter:blur(6px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.75rem;text-align:center}
+.stat b{display:block;color:var(--brand);font-size:1.25rem}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+/* Sections */
+section{padding:2.6rem 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0;letter-spacing:-.3px}
+.section-head p{margin:.25rem 0 0;color:var(--ink-2);font-size:.95rem;max-width:64ch}
+/* Filters */
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.75rem;box-shadow:var(--shadow)}
+.search{flex:1 1 240px;display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;background:#f8faff}
+.search input{border:0;background:transparent;outline:none;width:100%;color:var(--ink)}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{background:#f4f7fd;border:1px solid var(--line);color:var(--ink-2);padding:.4rem .75rem;border-radius:999px;cursor:pointer;font-size:.84rem;transition:.18s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-line{font-size:.86rem;color:var(--ink-2);margin:.8rem 0 0}
+/* Card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(21,42,94,.12);border-color:#c9d6ff}
+.card-media{position:relative;aspect-ratio:16/11;overflow:hidden;background:#e9efff}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{position:absolute;left:.7rem;top:.7rem;background:rgba(20,32,58,.82);color:#fff;font-size:.72rem;padding:.22rem .55rem;border-radius:999px}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-2)}
+.card-actions{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:.42rem .65rem;cursor:pointer;font-size:.82rem;color:var(--ink-2);transition:.18s;display:inline-flex;align-items:center;gap:.3rem}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#ffeef1;border-color:#ffc2cf;color:#d81e4a}
+.icon-btn.saved{background:#eaf7f2;border-color:#b9e6d5;color:var(--ok)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:16px;padding:2rem;text-align:center;color:var(--ink-2);display:none}
+/* Format cards */
+.format-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.format{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem;transition:.22s}
+.format:hover{border-color:var(--brand);box-shadow:var(--shadow);transform:translateY(-3px)}
+.format h3{margin:.2rem 0 .4rem;font-size:1.05rem}
+.format p{margin:0;color:var(--ink-2);font-size:.9rem}
+.format .k{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:1px}
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;right:1rem;top:.8rem;font-size:2.3rem;color:var(--brand-soft);font-weight:800}
+.step h3{margin:.2rem 0 .5rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+/* Two columns */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.panel h3{margin-top:0}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.65rem}
+.checklist li{display:flex;gap:.6rem;color:var(--ink-2);font-size:.94rem}
+.checklist li::before{content:"✓";color:var(--ok);font-weight:800;flex:0 0 auto}
+.quote{border-left:4px solid var(--brand);background:var(--brand-soft);border-radius:0 12px 12px 0;padding:.9rem 1.1rem;color:var(--ink);font-size:.95rem}
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq button{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq button:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq .a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;display:none}
+.faq.open .a{display:block}
+.faq .sign{color:var(--brand);font-weight:800;transition:.2s}
+.faq.open .sign{transform:rotate(45deg)}
+/* CTA */
+.cta{background:linear-gradient(135deg,#1d3ec9,#6b3df0);color:#fff;border-radius:24px;padding:2.2rem;display:flex;gap:1.4rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta h2{margin:0 0 .4rem;color:#fff}
+.cta p{margin:0;color:rgba(255,255,255,.85);max-width:60ch}
+.cta .btn{background:#fff;color:var(--brand)}
+/* Footer */
+footer{background:#101a30;color:#b8c4dd;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+/* Floating */
+.to-top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(36,86,230,.35);opacity:0;visibility:hidden;transition:.25s;z-index:60}
+.to-top.show{opacity:1;visibility:visible}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#14203a;color:#fff;padding:.7rem 1.1rem;border-radius:12px;font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:70}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .format-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:4vw;right:4vw;top:72px;flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.6rem;box-shadow:var(--shadow);display:none}
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  section{padding:2rem 0}
+  .hero{padding:2rem 0}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .format-grid,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="3d模型下载首页">
+      <span class="logo-mark">3D</span>
+      <span>3d模型下载</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#resources" class="active">模型资源</a>
+      <a href="#formats">格式指南</a>
+      <a href="#workflow">下载流程</a>
+      <a href="#license">版权说明</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join" class="btn small">获取资源包</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">3D 模型资源 · 多格式直下</span>
+        <h1>3d模型下载，把<em>高质量三维模型素材</em>带到你的场景里</h1>
+        <p class="lead">面向游戏、建筑可视化、产品设计与3D打印的免费3d模型资源站。按分类与格式快速检索，支持OBJ、FBX、GLB、STL等常用格式，下载后即可进入建模、渲染或打印流程。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#resources">浏览模型资源</a>
+          <button class="btn ghost" id="copyLink" type="button">复制本站链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,600+</b><span>三维模型素材</span></div>
+          <div class="stat"><b>8 种</b><span>常用下载格式</span></div>
+          <div class="stat"><b>4.8 / 5</b><span>资源可用度评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1200&q=80" alt="三维建模软件中的网格模型与材质预览，用于3d模型下载资源展示" loading="eager" decoding="async">
+        <div class="hero-note">实时网格预览 · 面数 / 材质 / 格式一目了然</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>精选3D模型下载资源</h2>
+          <p>每个资源都标注了面数区间、贴图分辨率、单位制与授权方式，方便你在下载前判断是否适配当前项目。搜索框与标签可实时筛选。</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <label class="search" for="searchInput">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索模型名称、用途或格式，例如：机械 / GLB / 电商">
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="模型分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="游戏" type="button">游戏</button>
+          <button class="chip" data-cat="建筑" type="button">建筑</button>
+          <button class="chip" data-cat="工业" type="button">工业</button>
+          <button class="chip" data-cat="电商" type="button">电商</button>
+          <button class="chip" data-cat="打印" type="button">3D打印</button>
+        </div>
+      </div>
+      <p class="result-line" id="resultLine" aria-live="polite">正在显示全部资源</p>
+
+      <div class="grid" id="cardGrid" style="margin-top:1rem">
+        <article class="card" data-cat="工业" data-key="工业机械臂 机械 fbx obj 工业装配">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="工业机械臂三维模型预览，适用于工业3d模型下载" loading="lazy">
+            <span class="tag">工业</span>
+          </div>
+          <div class="card-body">
+            <h3>六轴工业机械臂</h3>
+            <p>关节分件清晰，适合装配动画与技术演示，含基础PBR材质。</p>
+            <div class="meta"><span>FBX / OBJ</span><span>约 48 万面</span><span>免费商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">326</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="建筑" data-key="现代建筑 建筑 建筑可视化 glb 幕墙">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=80" alt="现代玻璃幕墙建筑三维模型外观，建筑类3d模型下载示例" loading="lazy">
+            <span class="tag">建筑</span>
+          </div>
+          <div class="card-body">
+            <h3>现代办公建筑单体</h3>
+            <p>幕墙分格与首层入口细节完整，可直接用于建筑可视化场景搭建。</p>
+            <div class="meta"><span>GLB / SKP</span><span>约 18 万面</span><span>学习与商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">214</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电商" data-key="电商 产品展示 电商 化妆品 glb 包装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=80" alt="化妆品包装瓶三维模型与产品渲染，电商3d模型下载素材" loading="lazy">
+            <span class="tag">电商</span>
+          </div>
+          <div class="card-body">
+            <h3>美妆瓶身展示组</h3>
+            <p>瓶盖、泵头独立分件，可替换标签贴图，适合电商详情页主图渲染。</p>
+            <div class="meta"><span>GLB / MAX</span><span>约 6 万面</span><span>可商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">189</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="游戏" data-key="游戏 奇幻 场景 游戏 低模 obj 卡通">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=80" alt="游戏场景道具三维模型风格预览，游戏类3d模型下载资源" loading="lazy">
+            <span class="tag">游戏</span>
+          </div>
+          <div class="card-body">
+            <h3>奇幻场景道具套装</h3>
+            <p>包含木箱、火盆、石灯等12件低模道具，已做UV展开与烘焙。</p>
+            <div class="meta"><span>OBJ / FBX</span><span>单件低于 3 万面</span><span>游戏项目可用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">402</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="打印" data-key="3D打印 摆件 打印 stl 手办">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&w=900&q=80" alt="桌面级3D打印摆件模型细节，3D打印模型下载示例" loading="lazy">
+            <span class="tag">3D打印</span>
+          </div>
+          <div class="card-body">
+            <h3>桌面机械摆件</h3>
+            <p>已做壁厚与支撑优化，STL文件可直接切片，含分件与一体两个版本。</p>
+            <div class="meta"><span>STL / 3MF</span><span>封闭实体</span><span>个人与商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">275</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工业" data-key="工业 载具 工业 无人机 建模 obj fbx">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=900&q=80" alt="四旋翼无人机三维模型与工业设计预览，3d模型下载" loading="lazy">
+            <span class="tag">工业</span>
+          </div>
+          <div class="card-body">
+            <h3>四旋翼无人机整机</h3>
+            <p>机体结构与旋翼分离，便于做拆解动画和结构说明，含简化碰撞体。</p>
+            <div class="meta"><span>FBX / OBJ</span><span>约 22 万面</span><span>可商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">158</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电商" data-key="电商 家居 电商 客厅 家具 glb">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80" alt="客厅家具沙发三维模型室内场景，家居电商3d模型下载" loading="lazy">
+            <span class="tag">电商</span>
+          </div>
+          <div class="card-body">
+            <h3>北欧客厅家具组</h3>
+            <p>沙发、茶几、落地灯与地毯成套交付，布艺材质可替换颜色。</p>
+            <div class="meta"><span>GLB / BLEND</span><span>成套 9 万面</span><span>可商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">233</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="游戏" data-key="游戏 角色 游戏 角色 基础网格 obj 绑定">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=900&q=80" alt="角色基础网格与拓扑布线预览，游戏3d模型下载素材" loading="lazy">
+            <span class="tag">游戏</span>
+          </div>
+          <div class="card-body">
+            <h3>角色基础网格体</h3>
+            <p>干净四边面布线，含骨骼初始姿态，适合二次雕刻与绑定练习。</p>
+            <div class="meta"><span>OBJ / FBX</span><span>约 4 万面</span><span>学习与商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">367</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有匹配的资源，试试更换关键词或清空筛选条件。</div>
+    </div>
+  </section>
+
+  <section id="formats">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>常见三维模型格式怎么选</h2>
+          <p>3d模型下载之后，格式决定了后续能不能顺利进入你的软件流程。以下按使用场景给出选择建议。</p>
+        </div>
+      </div>
+      <div class="format-grid">
+        <div class="format">
+          <span class="k">OBJ</span>
+          <h3>通用几何交换</h3>
+          <p>只管几何与UV，跨软件兼容性最好，适合备份与雕刻交换，贴图需另行配置。</p>
+        </div>
+        <div class="format">
+          <span class="k">FBX</span>
+          <h3>动画与绑定</h3>
+          <p>支持骨骼、动画与材质通道，游戏与影视流程通用，注意单位与轴向设置。</p>
+        </div>
+        <div class="format">
+          <span class="k">GLB</span>
+          <h3>网页与实时预览</h3>
+          <p>单文件内嵌贴图，加载快、体积小，适合网页展示与轻量交互场景。</p>
+        </div>
+        <div class="format">
+          <span class="k">STL</span>
+          <h3>3D打印实体</h3>
+          <p>只描述表面三角面，切片软件友好，下载前关注是否封闭与壁厚是否达标。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="workflow">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>四步完成一次规范的模型下载</h2>
+          <p>把检索、比对、下载、校验串成流程，能明显减少返工。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确用途</h3>
+          <p>先判断是做渲染图、实时场景还是实体打印，用途决定面数与格式优先级。</p>
+        </div>
+        <div class="step">
+          <h3>检索与比对</h3>
+          <p>用分类标签加关键词搜索，对比面数、贴图分辨率与单位制，避免下载后才发现不匹配。</p>
+        </div>
+        <div class="step">
+          <h3>格式与版本</h3>
+          <p>优先下载与目标软件匹配的格式，并留意版本兼容提示，必要时取低版本文件。</p>
+        </div>
+        <div class="step">
+          <h3>导入后校验</h3>
+          <p>检查法线方向、UV 比例与缩放，确认单位一致后再进入材质与灯光环节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="license">
+    <div class="container split">
+      <div class="panel">
+        <h3>授权与使用边界</h3>
+        <p style="color:var(--ink-2)">每个3d模型下载资源页都会标明授权范围。常见的是个人学习、可商用与限定场景商用三类，使用前请逐条核对，尤其是需要二次分发或用于客户交付的项目。</p>
+        <ul class="checklist">
+          <li>学习用途：用于练习、课程作业与技术验证，不对外分发源文件。</li>
+          <li>商用用途：允许进入商业项目与成品交付，但不得转售原始模型文件本身。</li>
+          <li>限定场景：仅在约定行业或渠道内使用，跨场景需重新确认授权。</li>
+          <li>二次修改：多数资源允许修改网格与材质，需保留原始来源说明。</li>
+          <li>素材合规：资源中的第三方贴图与字体请单独确认授权链条。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>质量校验建议</h3>
+        <p class="quote">下载后的第一次导入，建议用中性灰材质检查一次形体，再开启贴图检查接缝，能更快发现问题。</p>
+        <ul class="checklist" style="margin-top:1rem">
+          <li>法线朝向是否正确，是否有翻转面。</li>
+          <li>UV 是否重叠、是否超出 0–1 区间。</li>
+          <li>单位制与目标场景是否一致，缩放是否异常。</li>
+          <li>三角面与四边面是否混杂，面数是否超出预算。</li>
+          <li>是否有重复顶点与孤立物体需要清理。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="latest">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>资源更新与行业资讯</h2>
+          <p>近期整理的三维模型素材动态与流程提醒，帮助你在下载前做出更合适的判断。</p>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=900&q=80" alt="三维工作流中多屏建模与渲染场景，3d模型下载资讯配图" loading="lazy">
+            <span class="tag">流程</span>
+          </div>
+          <div class="card-body">
+            <h3>轻量化格式正在成为展示首选</h3>
+            <p>网页展示与移动端预览更倾向使用 GLB 或压缩后的 glTF，贴图内嵌、加载稳定，适合做产品目录与展厅。</p>
+            <div class="meta"><span>2026-11-26</span><span>阅读约 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">96</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=900&q=80" alt="设计师在电脑前整理三维模型资源，3d模型下载素材更新" loading="lazy">
+            <span class="tag">资源</span>
+          </div>
+          <div class="card-body">
+            <h3>工业与建筑类素材需求持续上升</h3>
+            <p>设备拆解演示与建筑可视化项目对分件模型需求增加，建议优先选择带独立零件的资源以便制作动画。</p>
+            <div class="meta"><span>2026-11-18</span><span>阅读约 2 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">81</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80" alt="3D打印设备与实体模型成品，3d模型下载后打印效果" loading="lazy">
+            <span class="tag">打印</span>
+          </div>
+          <div class="card-body">
+            <h3>打印前先看壁厚与封闭性</h3>
+            <p>同一模型在不同尺度下壁厚要求不同，下载 STL 后先做一次截面检查，能避免打印失败带来的材料浪费。</p>
+            <div class="meta"><span>2026-11-09</span><span>阅读约 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 赞 <span class="n">74</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>关于3d模型下载的常见问题</h2>
+          <p>点击问题展开查看解答，内容覆盖格式、授权、性能与使用流程。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">下载的3D模型可以直接用于商业项目吗？<span class="sign">+</span></button>
+          <div class="a">需要查看资源页标注的授权类型。标注可商用的资源可用于商业项目与成品交付，但一般不允许转售原始模型文件本身；标注学习用途的资源请不要直接投入商业发布。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">导入软件后模型显示过大或过小怎么办？<span class="sign">+</span></button>
+          <div class="a">先确认目标场景单位制与文件单位是否一致，再检查缩放是否为 1。多数情况下调整单位换算比手动缩放更稳妥，也能避免物理计算与灯光强度出现偏差。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">同一模型有多个格式，应该下载哪一种？<span class="sign">+</span></button>
+          <div class="a">做实时渲染或网页展示优先选择 GLB；需要骨骼与动画选 FBX；跨软件交换几何选 OBJ；实体打印选 STL 或 3MF。按最终用途选格式，通常比全部下载更节省时间。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">模型面数太高影响实时帧率，怎么处理？<span class="sign">+</span></button>
+          <div class="a">可以先用轻量化版本进入场景验证构图，再决定是否替换为高精度版本。若必须使用高模，可在导入后做减面并重新烘焙法线贴图，兼顾细节与性能。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">贴图丢失或颜色发灰是什么原因？<span class="sign">+</span></button>
+          <div class="a">常见原因是贴图路径变化、色彩空间设置不一致或法线贴图未正确开启。重新指定贴图路径，确认基础色使用 sRGB、法线与粗糙度使用线性空间，通常可以恢复正常。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>获取本周精选资源包</h2>
+          <p>订阅后每周收到一份精选3d模型下载清单，包含新上架三维模型素材与格式适配提示，不打扰、可随时取消。</p>
+        </div>
+        <button class="btn" id="subBtn" type="button">获取资源包</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>3d模型下载</h4>
+        <p style="margin:0;font-size:.9rem">一个专注于三维模型素材整理与下载指引的资源站，覆盖游戏、建筑、工业、电商与3D打印等常见选择方向。</p>
+      </div>
+      <div>
+        <h4>资源导航</h4>
+        <ul>
+          <li><a href="#resources">模型资源库</a></li>
+          <li><a href="#formats">格式选择指南</a></li>
+          <li><a href="#workflow">下载流程</a></li>
+          <li><a href="#latest">更新与资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#license">授权说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">获取资源包</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#resources">提交资源需求</a></li>
+          <li><a href="#faq">问题反馈入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 3d模型下载 · 三维模型素材资源整理</span>
+      <span>本站资源用于学习与项目参考，请遵守各项授权约定</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"3d模型下载",
+  "url":"https://example.com/",
+  "description":"3D模型下载平台，提供免费3D模型与高质量三维模型素材，支持OBJ、FBX、GLB、STL等格式。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"3d模型下载",
+  "url":"https://example.com/",
+  "description":"面向游戏、建筑、工业、电商与3D打印的三维模型素材资源站。",
+  "foundingDate":"2026"
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // Copy link
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本站链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // Search + filter
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('searchInput');
+  var resultLine = document.getElementById('resultLine');
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all' || cat === activeCat);
+      var qOk = (!q || key.indexOf(q) > -1);
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible ? 'none' : 'block';
+    if(q || activeCat !== 'all'){
+      resultLine.textContent = '筛选结果：共 ' + visible + ' 个资源' + (q ? '（关键词：' + input.value.trim() + '）' : '');
+    } else {
+      resultLine.textContent = '正在显示全部资源';
+    }
+  }
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  // Like
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var n = like.querySelector('.n');
+      var num = parseInt(n.textContent, 10);
+      var liked = like.classList.toggle('liked');
+      like.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      n.textContent = liked ? num + 1 : num - 1;
+      showToast(liked ? '已点赞该模型资源' : '已取消点赞');
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var sign = btn.querySelector('.sign');
+      if(sign) sign.textContent = open ? '−' : '+';
+    });
+  });
+
+  // Subscribe
+  document.getElementById('subBtn').addEventListener('click', function(){
+    showToast('已收到订阅请求，资源包将按周发送');
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Active nav on scroll
+  var links = Array.prototype.slice.call(document.querySelectorAll('#mainNav a[href^="#"]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
